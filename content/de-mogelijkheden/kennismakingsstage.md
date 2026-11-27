@@ -32,6 +32,8 @@ De kennismakingsstage kost **€ 180**.
 
 Besluit je lid te worden? Dan wordt de **€ 180 volledig verrekend als korting op je inschrijfgeld**. De stage kost je dan in feite niets extra.
 
+<p class="note">De 6 starts maak je normaal gesproken verdeeld over twee dagen. Lukt dat niet, dan plan je samen één of meer extra dagen in. Starts die je dit seizoen niet meer maakt, kun je eventueel nog in het volgende seizoen maken; daarna vervalt het recht op de starts. Maak je niet alle 6 starts, dan krijg je het stagegeld niet (gedeeltelijk) terug.</p>
+
 ## Aanmelden
 
 **E-mail:** {{< email >}}
