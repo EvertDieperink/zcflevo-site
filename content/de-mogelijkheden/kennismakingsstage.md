@@ -24,8 +24,6 @@ De stage omvat **6 starts met instructeur**, meestal verdeeld over twee vliegdag
 3. **Stage volgen:** je draait twee volledige dagen mee, vliegt 6 starts met een instructeur en maakt kennis met alle aspecten van de club.
 4. **Beslissing:** na afloop meld je per mail aan {{< email >}} of je verder wilt als clublid. De penningmeester stuurt je vervolgens een lidmaatschapsfactuur.
 
-> De stagestarts moeten in principe binnen één seizoen worden gemaakt. Als dat door omstandigheden niet mogelijk is, kan in overleg worden afgesproken om in het volgende seizoen verder te gaan.
-
 ## Kosten
 
 De kennismakingsstage kost **€ 180**.
